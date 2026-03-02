@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile — MyAccount</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">MyAccount</div>
+    <div class="nav-links">
+      <a href="profile.html" class="active">Profile</a>
+      <a href="settings.html">Settings</a>
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <div class="profile-hero">
+      <div class="avatar-ring">
+        <div class="avatar">BA</div>
+      </div>
+      <div class="profile-info">
+        <h1 id="profileName">Basil Al-Harbi</h1>
+        <span class="role-badge">Front-End Developer</span>
+        <p class="bio">Passionate front-end developer focused on building modern and responsive user interfaces.</p>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-num">12</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">3</span>
+        <span class="stat-label">Years Exp.</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">8</span>
+        <span class="stat-label">Skills</span>
+      </div>
+    </div>
+
+    <div class="profile-footer-actions">
+      <a href="settings.html" class="btn-primary">Edit Profile & Settings</a>
+      <button class="btn-outline" onclick="logout()">Log Out</button>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

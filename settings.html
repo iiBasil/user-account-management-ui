@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings — MyAccount</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">MyAccount</div>
+    <div class="nav-links">
+      <a href="profile.html">Profile</a>
+      <a href="settings.html" class="active">Settings</a>
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <div class="settings-header">
+      <h1>Settings</h1>
+      <p>Manage your account preferences</p>
+    </div>
+
+    <div class="settings-grid">
+
+      <!-- account info -->
+      <section class="settings-card">
+        <h3>Account Info</h3>
+
+        <div class="form-group">
+          <label for="newName">Display Name</label>
+          <input type="text" id="newName" placeholder="Your name"/>
+        </div>
+
+        <div class="form-group">
+          <label for="newPassword">New Password</label>
+          <input type="password" id="newPassword" placeholder="Leave blank to keep current"/>
+        </div>
+      </section>
+
+      <!-- preferences -->
+      <section class="settings-card">
+        <h3>Preferences</h3>
+
+        <div class="toggle-row">
+          <div>
+            <span class="toggle-label">Dark Mode</span>
+            <span class="toggle-hint">Switch to dark theme</span>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="darkToggle" onchange="toggleDarkFromSwitch(this)"/>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <span class="toggle-label">Notifications</span>
+            <span class="toggle-hint">Receive email updates</span>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="notifToggle"/>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="save-row">
+      <button class="btn-primary" onclick="saveSettings()">Save Changes</button>
+      <span id="saveMsg" class="save-msg hidden">✓ Changes saved!</span>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
